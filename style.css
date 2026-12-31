@@ -1,0 +1,88 @@
+body {
+    background-color: #90c3e8;
+    font-family: Arial, sans-serif;
+    color: #292d3e;
+}
+
+header h1 {
+    color: #151515;
+}
+
+.logo-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #1d4061;
+    color: white;
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+
+.nav-link {
+    color: #0c0d0d;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    color: #131414;
+}
+
+.content-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+h2 {
+    color: #141415;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* CSS Box Model */
+.box {
+    width: 100%;
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 30px;
+    border: 8px solid #87aed2;
+    background-color: #eee7f8;
+    box-sizing: border-box;
+    text-align: center;
+    overflow-wrap: break-word;
+}
+
+.btn-primary {
+    background-color: #09021d;
+    border-color: #6fa1c1;
+}
+
+.btn-primary:hover {
+    background-color: #61bdd2;
+    border-color: #3d5d81;
+}
+
+footer {
+    background-color: #478999;
+    color: white;
+}
+
+@media (max-width: 576px) {
+    .content-box {
+        padding: 15px;
+    }
+
+    .box {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    form.w-75 {
+        width: 100% !important;
+    }
+}
+
